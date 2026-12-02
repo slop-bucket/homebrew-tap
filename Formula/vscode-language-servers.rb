@@ -11,9 +11,9 @@ class VscodeLanguageServers < Formula
   end
 
   bottle do
-    root_url "https://github.com/slop-bucket/homebrew-tap/releases/download/vscode-language-servers-1.147.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "95557f9983e8f30d1fb1f2af15e7c6184cfbae7800106c3b8ae43fe2ca91e12d"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "e5df8118414a85cff10fa4507ceac53ef962056cb67f24d9b07f922eeaa2d516"
+    root_url "https://github.com/slop-bucket/homebrew-tap/releases/download/vscode-language-servers-1.148.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "3762e0e2fe32711cbe33f7121fec4c5816adb145489a9fc1378bbfd9289776cd"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "a8bd555233901d058b106878b493bfaeb90d4d819e2c9f75b1e1f093df6531ff"
   end
 
   depends_on "pnpm" => :build
