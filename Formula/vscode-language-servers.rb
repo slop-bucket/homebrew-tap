@@ -1,8 +1,8 @@
 class VscodeLanguageServers < Formula
   desc "CSS/LESS/SCSS, HTML, and JSON language servers from VS Code"
   homepage "https://github.com/microsoft/vscode"
-  url "https://github.com/microsoft/vscode/archive/refs/tags/1.150.0.tar.gz"
-  sha256 "37db3a563d4bf30d756377cdd7cc0ca89afa459bacddbd97093344e157ee9159"
+  url "https://github.com/microsoft/vscode/archive/refs/tags/1.151.0.tar.gz"
+  sha256 "18e6f578b9aa6f225dd84fdba87ce6b021ce439226c3d7c7fb4de4a5a2f866ba"
   license "MIT"
 
   livecheck do
