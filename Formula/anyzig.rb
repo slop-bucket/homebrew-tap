@@ -14,9 +14,9 @@ class Anyzig < Formula
   end
 
   bottle do
-    root_url "https://github.com/slop-bucket/homebrew-tap/releases/download/anyzig-2026.11.12"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "129a2af7971763a8f8503f0a2099b0f50b49cc94fc5aaabda7369ae5b02c3d14"
+    root_url "https://github.com/slop-bucket/homebrew-tap/releases/download/anyzig-2026.12.29"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "8da338de3b9439102d5523c301dd1402c3c962b67b8747f84bf40681cacbd342"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "6aa63ddb2c406b48cb6c75c5e4a53e3da94f7dad6b8ee3985d4eb4ee213bc510"
   end
 
   keg_only "it conflicts with zig and zls"
